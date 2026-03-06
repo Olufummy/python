@@ -1,6 +1,6 @@
 # print("hello isaac") 
 
-isaac = 10
+isaac = 30
 
 if isaac >= 18:
     print("isaac is an adult")
@@ -11,4 +11,5 @@ else:
     
 
 # for i in range(5):
+
 #     print("This is line number", i + 1) 
